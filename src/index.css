@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F5F0E8;
+  --color-ink: #1A1A18;
+  --color-vermillon: #C73E1D;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Archivo", sans-serif;
+  --font-jp: "Shippori Mincho", serif;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.kicker {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+}

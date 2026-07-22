@@ -1,0 +1,6 @@
+{
+  "name": "Extracteur Photos Google Maps · Dodai Studio",
+  "description": "Téléchargez facilement les images et photos d'établissements Google Maps en haute résolution maximale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
